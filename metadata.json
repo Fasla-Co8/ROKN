@@ -1,0 +1,6 @@
+{
+  "name": "ركن – الوسائل التعليمية والمصادر التربوية",
+  "description": "موقع ركن الرسمي للوسائل التعليمية، الكتب التربوية، والخدمات التعليمية للأطفال والآباء والمعلمين والمؤسسات التعليمية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

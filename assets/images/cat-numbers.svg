@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="كتب الأرقام والحساب">
+  <rect width="400" height="300" fill="#F2F6FA"/>
+  <ellipse cx="200" cy="252" rx="124" ry="11" fill="#DCE5F0"/>
+  <!-- Numbers Book -->
+  <rect x="112" y="42" width="166" height="206" rx="8" fill="#071B3A"/>
+  <rect x="112" y="42" width="22" height="206" rx="5" fill="#28A66A"/>
+  <rect x="146" y="58" width="116" height="174" rx="5" fill="#FFFFFF"/>
+  <!-- Number Grid -->
+  <rect x="158" y="72" width="42" height="44" rx="6" fill="#FFE500"/>
+  <text x="179" y="104" font-family="Tahoma, Arial, sans-serif" font-size="28" font-weight="bold" fill="#071B3A" text-anchor="middle">١</text>
+  <rect x="208" y="72" width="42" height="44" rx="6" fill="#173D68"/>
+  <text x="229" y="104" font-family="Tahoma, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle">٢</text>
+  <rect x="158" y="124" width="42" height="44" rx="6" fill="#28A66A"/>
+  <text x="179" y="156" font-family="Tahoma, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle">٣</text>
+  <rect x="208" y="124" width="42" height="44" rx="6" fill="#F2F6FA" stroke="#071B3A" stroke-width="2"/>
+  <text x="229" y="156" font-family="Tahoma, Arial, sans-serif" font-size="26" font-weight="bold" fill="#071B3A" text-anchor="middle">123</text>
+  <!-- Counting Beads Row -->
+  <line x1="158" y1="196" x2="250" y2="196" stroke="#071B3A" stroke-width="3"/>
+  <circle cx="172" cy="196" r="8" fill="#FFE500" stroke="#071B3A" stroke-width="2"/>
+  <circle cx="192" cy="196" r="8" fill="#28A66A"/>
+  <circle cx="212" cy="196" r="8" fill="#173D68"/>
+  <circle cx="232" cy="196" r="8" fill="#FFE500" stroke="#071B3A" stroke-width="2"/>
+  <!-- Floating Cubes -->
+  <rect x="52" y="156" width="46" height="46" rx="6" fill="#FFE500" transform="rotate(-10 75 179)"/>
+  <text x="75" y="189" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#071B3A" text-anchor="middle" transform="rotate(-10 75 179)">+</text>
+  <rect x="296" y="84" width="48" height="48" rx="6" fill="#28A66A" transform="rotate(12 320 108)"/>
+  <text x="320" y="118" font-family="Tahoma, Arial, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF" text-anchor="middle" transform="rotate(12 320 108)">٤</text>
+</svg>

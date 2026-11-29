@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="كتب الرسم والإبداع">
+  <rect width="400" height="300" fill="#F2F6FA"/>
+  <ellipse cx="200" cy="252" rx="130" ry="11" fill="#DCE5F0"/>
+  <!-- Spiral Sketchbook -->
+  <rect x="88" y="54" width="212" height="186" rx="8" fill="#FFFFFF" stroke="#071B3A" stroke-width="3"/>
+  <!-- Spiral Rings -->
+  <g fill="#173D68">
+    <rect x="112" y="42" width="10" height="22" rx="5"/>
+    <rect x="142" y="42" width="10" height="22" rx="5"/>
+    <rect x="172" y="42" width="10" height="22" rx="5"/>
+    <rect x="202" y="42" width="10" height="22" rx="5"/>
+    <rect x="232" y="42" width="10" height="22" rx="5"/>
+    <rect x="262" y="42" width="10" height="22" rx="5"/>
+  </g>
+  <!-- Drawing Guide Grid & Geometric House Sketch -->
+  <rect x="112" y="84" width="164" height="134" rx="4" fill="#F6F8FB"/>
+  <polygon points="194,100 144,142 244,142" fill="#FFE500" stroke="#071B3A" stroke-width="2.5"/>
+  <rect x="156" y="142" width="76" height="58" fill="#FFFFFF" stroke="#071B3A" stroke-width="2.5"/>
+  <rect x="182" y="166" width="24" height="34" fill="#28A66A"/>
+  <circle cx="248" cy="108" r="14" fill="#28A66A" opacity="0.25"/>
+  <!-- Ruler & Paintbrush -->
+  <g transform="translate(268, 92) rotate(18)">
+    <rect width="26" height="142" rx="3" fill="#FFE500" stroke="#071B3A" stroke-width="2"/>
+    <line x1="0" y1="24" x2="10" y2="24" stroke="#071B3A" stroke-width="2"/>
+    <line x1="0" y1="48" x2="10" y2="48" stroke="#071B3A" stroke-width="2"/>
+    <line x1="0" y1="72" x2="10" y2="72" stroke="#071B3A" stroke-width="2"/>
+    <line x1="0" y1="96" x2="10" y2="96" stroke="#071B3A" stroke-width="2"/>
+    <line x1="0" y1="120" x2="10" y2="120" stroke="#071B3A" stroke-width="2"/>
+  </g>
+  <!-- Color Palette -->
+  <ellipse cx="78" cy="196" rx="36" ry="28" fill="#FFFFFF" stroke="#071B3A" stroke-width="2.5"/>
+  <circle cx="64" cy="188" r="7" fill="#FFE500"/>
+  <circle cx="84" cy="182" r="7" fill="#28A66A"/>
+  <circle cx="94" cy="200" r="7" fill="#173D68"/>
+  <circle cx="72" cy="208" r="5" fill="#F2F6FA" stroke="#071B3A" stroke-width="1.5"/>
+</svg>

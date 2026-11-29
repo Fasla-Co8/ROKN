@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="تطوير المناهج والأنشطة التفاعلية">
+  <rect width="400" height="300" fill="#102D55"/>
+  <!-- Open Curriculum Guide + Interactive Modules -->
+  <rect x="64" y="60" width="272" height="176" rx="8" fill="#FFFFFF"/>
+  <line x1="200" y1="60" x2="200" y2="236" stroke="#DCE5F0" stroke-width="3"/>
+  <!-- Left Page: Interactive Blocks -->
+  <rect x="86" y="84" width="92" height="36" rx="5" fill="#FFE500"/>
+  <rect x="98" y="98" width="56" height="8" rx="4" fill="#071B3A"/>
+  <rect x="86" y="132" width="42" height="42" rx="5" fill="#28A66A"/>
+  <rect x="136" y="132" width="42" height="42" rx="5" fill="#173D68"/>
+  <rect x="86" y="186" width="92" height="24" rx="4" fill="#F2F6FA" stroke="#071B3A" stroke-width="1.5"/>
+  <!-- Right Page: Structured Lessons -->
+  <circle cx="232" cy="102" r="14" fill="#071B3A"/>
+  <text x="232" y="107" font-family="Tahoma, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFE500" text-anchor="middle">١</text>
+  <rect x="256" y="96" width="60" height="10" rx="4" fill="#071B3A"/>
+
+  <circle cx="232" cy="146" r="14" fill="#28A66A"/>
+  <text x="232" y="151" font-family="Tahoma, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">٢</text>
+  <rect x="256" y="140" width="60" height="10" rx="4" fill="#173D68" opacity="0.6"/>
+
+  <circle cx="232" cy="190" r="14" fill="#FFE500"/>
+  <text x="232" y="195" font-family="Tahoma, Arial, sans-serif" font-size="14" font-weight="bold" fill="#071B3A" text-anchor="middle">٣</text>
+  <rect x="256" y="184" width="60" height="10" rx="4" fill="#173D68" opacity="0.6"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="كتب الحروف الإنجليزية">
+  <rect width="400" height="300" fill="#F2F6FA"/>
+  <ellipse cx="200" cy="252" rx="120" ry="11" fill="#DCE5F0"/>
+  <!-- Workbook Cover -->
+  <rect x="112" y="42" width="166" height="206" rx="8" fill="#173D68"/>
+  <rect x="112" y="42" width="22" height="206" rx="5" fill="#071B3A"/>
+  <rect x="146" y="58" width="116" height="174" rx="5" fill="#FFFFFF"/>
+  <rect x="146" y="58" width="116" height="24" rx="4" fill="#FFE500"/>
+  <!-- Letters A B C -->
+  <text x="176" y="138" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#071B3A" text-anchor="middle">A</text>
+  <text x="226" y="138" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#28A66A" text-anchor="middle">B</text>
+  <text x="204" y="186" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#173D68" text-anchor="middle">C</text>
+  <rect x="164" y="200" width="80" height="10" rx="5" fill="#FFE500"/>
+  <!-- Side Flashcards -->
+  <g transform="translate(56, 86) rotate(-10)">
+    <rect width="54" height="72" rx="6" fill="#FFFFFF" stroke="#071B3A" stroke-width="2.5"/>
+    <text x="27" y="48" font-family="Arial, sans-serif" font-size="32" font-weight="900" fill="#28A66A" text-anchor="middle">D</text>
+  </g>
+  <g transform="translate(290, 146) rotate(8)">
+    <rect width="56" height="74" rx="6" fill="#FFE500" stroke="#071B3A" stroke-width="2.5"/>
+    <text x="28" y="49" font-family="Arial, sans-serif" font-size="32" font-weight="900" fill="#071B3A" text-anchor="middle">E</text>
+  </g>
+</svg>

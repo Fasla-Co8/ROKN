@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="كتب التلوين للأطفال">
+  <rect width="400" height="300" fill="#F2F6FA"/>
+  <ellipse cx="205" cy="250" rx="135" ry="12" fill="#DCE5F0"/>
+  <!-- Open Coloring Book -->
+  <rect x="64" y="66" width="272" height="174" rx="8" fill="#071B3A"/>
+  <rect x="74" y="74" width="124" height="158" rx="4" fill="#FFFFFF"/>
+  <rect x="202" y="74" width="124" height="158" rx="4" fill="#FFFFFF"/>
+  <line x1="200" y1="74" x2="200" y2="232" stroke="#DCE5F0" stroke-width="3"/>
+  <!-- Left Page: Butterfly Line Art Partially Colored -->
+  <path d="M136 142 C110 110, 88 122, 96 148 C102 166, 124 162, 136 154 Z" fill="#FFE500" stroke="#071B3A" stroke-width="2.5"/>
+  <path d="M136 142 C162 110, 184 122, 176 148 C170 166, 148 162, 136 154 Z" fill="#28A66A" stroke="#071B3A" stroke-width="2.5"/>
+  <path d="M136 156 C114 162, 102 184, 114 194 C126 202, 134 182, 136 168 Z" fill="#FFFFFF" stroke="#071B3A" stroke-width="2.5"/>
+  <path d="M136 156 C158 162, 170 184, 158 194 C146 202, 138 182, 136 168 Z" fill="#FFFFFF" stroke="#071B3A" stroke-width="2.5"/>
+  <rect x="133" y="132" width="6" height="44" rx="3" fill="#071B3A"/>
+  <!-- Right Page: Sun & Flowers Line Art -->
+  <circle cx="290" cy="112" r="16" fill="#FFE500" stroke="#071B3A" stroke-width="2.5"/>
+  <path d="M236 196 Q264 164 294 196" fill="none" stroke="#28A66A" stroke-width="3"/>
+  <circle cx="250" cy="158" r="12" fill="none" stroke="#071B3A" stroke-width="2.2"/>
+  <circle cx="250" cy="158" r="4" fill="#FFE500"/>
+  <line x1="250" y1="170" x2="250" y2="206" stroke="#28A66A" stroke-width="3"/>
+  <!-- Colored Pencils on Side -->
+  <g transform="translate(312, 118) rotate(22)">
+    <rect x="0" y="18" width="16" height="96" rx="2" fill="#FFE500"/>
+    <polygon points="0,18 8,0 16,18" fill="#F4D7B5"/>
+    <polygon points="5,7 8,0 11,7" fill="#071B3A"/>
+  </g>
+  <g transform="translate(338, 128) rotate(22)">
+    <rect x="0" y="18" width="16" height="96" rx="2" fill="#28A66A"/>
+    <polygon points="0,18 8,0 16,18" fill="#F4D7B5"/>
+    <polygon points="5,7 8,0 11,7" fill="#28A66A"/>
+  </g>
+  <g transform="translate(46, 152) rotate(-18)">
+    <rect x="0" y="18" width="16" height="86" rx="2" fill="#173D68"/>
+    <polygon points="0,18 8,0 16,18" fill="#F4D7B5"/>
+    <polygon points="5,7 8,0 11,7" fill="#173D68"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="ورش العمل والتدريب التربوي">
+  <rect width="400" height="300" fill="#102D55"/>
+  <!-- Presentation Board -->
+  <rect x="78" y="46" width="244" height="154" rx="8" fill="#FFFFFF"/>
+  <rect x="96" y="64" width="208" height="118" rx="4" fill="#F2F6FA"/>
+  <!-- Chart & Idea Lightbulb on Board -->
+  <circle cx="152" cy="122" r="30" fill="#FFE500"/>
+  <path d="M142 122 L150 130 L165 112" fill="none" stroke="#071B3A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="200" y="96" width="84" height="12" rx="4" fill="#071B3A"/>
+  <rect x="200" y="118" width="66" height="10" rx="4" fill="#28A66A"/>
+  <rect x="200" y="138" width="76" height="10" rx="4" fill="#173D68" opacity="0.45"/>
+  <!-- Board Stand -->
+  <line x1="150" y1="200" x2="124" y2="254" stroke="#FFE500" stroke-width="8" stroke-linecap="round"/>
+  <line x1="250" y1="200" x2="276" y2="254" stroke="#FFE500" stroke-width="8" stroke-linecap="round"/>
+  <line x1="200" y1="200" x2="200" y2="248" stroke="#28A66A" stroke-width="8" stroke-linecap="round"/>
+</svg>
